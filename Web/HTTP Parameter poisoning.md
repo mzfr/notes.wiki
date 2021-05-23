@@ -1,5 +1,3 @@
-# HTTP Parameter poisoning
-
 Different Tech has different ways of accepting the parameter passed. This is because there is no RFC or anything defined for this.
 
 - We usually see this in loads of Password reset functionality that if we send a requests with multiple `email` then only the first one is considered.

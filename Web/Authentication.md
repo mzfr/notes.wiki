@@ -1,5 +1,3 @@
-# Authentication
-
 ## SAML
 
 SAML basically used for providing SSO(single sign on).

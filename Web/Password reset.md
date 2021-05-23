@@ -1,5 +1,3 @@
-# Password reset
-
 - For testing multiple email ID:
     - `email=victim@tld.xyz&email=victim=attacker@tld.xyz`
     - `email="victim@mail.tld%0a%0dcc:attacker@mail.tld"`

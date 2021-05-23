@@ -1,5 +1,3 @@
-# IDOR
-
 ## API-1-2019: Testing for IDOR/Broken object level authorization:
 
 Difficulty: Easy 

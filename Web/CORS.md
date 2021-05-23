@@ -1,5 +1,3 @@
-# CORS
-
 - Cross origin resource sharing
 - This can used to retrieve data from API/websites which shouldn't be able to access the legit website.
 - Meaning an attacker might be able to show some data with some evil stuff on/from the legit website.

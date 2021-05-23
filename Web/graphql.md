@@ -1,5 +1,3 @@
-# graphql
-
 - Kind of Similar to SQL
     - Since it's a standard to request and organize data.
 - Usually the endpoint is `/graphql`
