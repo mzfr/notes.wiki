@@ -1,5 +1,3 @@
-# Activities
-
 Activities are basically the GUI screen that we seen in an android app.
 
 - `run [app.activity.info](http://app.activity.info)-a <package-name>`

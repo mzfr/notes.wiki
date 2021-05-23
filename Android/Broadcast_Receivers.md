@@ -1,5 +1,3 @@
-# Broadcast Receivers
-
 They are responsible for providing you all the notifications that you get. Also sometimes they pass around bits and pieces of information to other/multiple applications.
 
 - `run [app.broadcast.info](http://app.broadcast.info) -a <package-name>`

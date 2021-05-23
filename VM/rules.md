@@ -1,6 +1,4 @@
-## Rules
-
-These are the must do's and don'ts of making the boot2root machine.
+These are the must **do's** and **don'ts** of making the boot2root machine.
 
 * Always link `.bash_history` file to `/dev/null`
     - `ln -sf /dev/null .bash_history`

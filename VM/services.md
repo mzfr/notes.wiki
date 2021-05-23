@@ -1,5 +1,3 @@
-# Runing Services on startup
-
 __In my experience it's better to use systemd rather then putting your head under this supervisor setup__
 
 ## Supervisor

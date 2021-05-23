@@ -1,5 +1,3 @@
-# Commands
-
 So these are just collections of command that might be helpful.
 
 ### adb

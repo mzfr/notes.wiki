@@ -1,5 +1,3 @@
-# Content Providers
-
 These are the third party application which can access the data from the application or provide it with some sensitive data. Ex: Like an app providing login via Facebook would have an activity that provokes the facebook login and stuff. After that facebook SDK would handle everything and once validated it will give the main application all the data required.
 
 The main issue with content provider activity is that they do not mention `android:exported=false` explicitly. If on any Content providers exported is set to true or is not mentioned at all then it could be vulnerable. It's sometime possible that they are exported but if that is the case then check that they are given certain permission. If they are exported and have `null` permission then that could be a big issue.

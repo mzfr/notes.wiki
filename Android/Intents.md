@@ -1,5 +1,3 @@
-# Intents
-
 Basically a data object that tells what task is to be performed.
 
 ```jsx

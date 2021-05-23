@@ -1,5 +1,3 @@
-# Permissions
-
 So every app asks for permission and each permission is defined in the *AndroidManifest.xml*
 
 Ex: If an app is asking for `Read SMS` then it would be defined something like: `android.permission.READ_SMS`

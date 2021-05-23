@@ -1,5 +1,3 @@
-# Services
-
 Runs code inside the application.
 
 - These are implemented on `onStartCommand()` , this method accepts the intent

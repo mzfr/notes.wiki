@@ -1,5 +1,3 @@
-## Setup Fail2ban on ubuntu
-
 To setup fail2ban on ubuntu for the SSH port we do the following:
 
 ### Installation

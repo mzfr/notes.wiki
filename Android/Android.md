@@ -1,5 +1,3 @@
-# Android
-
 I will try to make them in such a way that I can also share it with others as well. Hope this will be helpful for me as well as other people.
 
 ### General
