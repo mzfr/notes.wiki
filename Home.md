@@ -7,18 +7,12 @@ These are just some of my old notes I made about random stuff that I learned. Th
 	+ [Web](web)
 	+ [Cryptography](Cryptography)
 	+ [Forensics](forensics)
-
 * Making a boot2root VM
 	+ [Important rules](rules)
 	+ [General things](Make-boot2root-VM)
 	+ [Setting Systemd services](services)
 	+ [Setting fail2ban](fail2ban)
-
-* [Hacking boot2root/ OSCP notes](boot2root)
-
-* [A bit of VIM stuff](Learning-Vim)
-
-* BugBounty notes for Android
+* BugBounty notes for **Android**
 	+ [General](Android)
 	+ [Adb/drozer commands](Commands)
 	+ [Intents](Intents)
@@ -27,7 +21,8 @@ These are just some of my old notes I made about random stuff that I learned. Th
 	+ [Broadcast Receivers](Broadcast_Receivers)
 	+ [Content Providers](Content_Providers)
 	+ [Services](Services)
-
-* [Some Bluetooth stuff I tried](bluetooth)(nothing big)
+* [Starting with (n)vim](Learning-Vim)
+* [Bluetooth](bluetooth)(nothing big)
+* [Hacking boot2root/ OSCP notes](boot2root)
 
 
