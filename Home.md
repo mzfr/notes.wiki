@@ -18,6 +18,8 @@ These are just some of my old notes I made about random stuff that I learned. Th
 
 * [Hacking boot2root/ OSCP notes](boot2root)
 
+* [A bit of VIM stuff](Learning-Vim)
+
 * BugBounty notes for Android
 	+ [General](Android)
 	+ [Adb/drozer commands](Commands)
