@@ -45,3 +45,22 @@ In 'strings.xml` you will find lot of APIs. It's possible to use some in wrong m
     - https://maps.googleapis.com/maps/api/staticmap?center=40.714728,-73.998672&zoom=12&size=2500x2000&maptype=roadmap&key=
     - Post the key and see it works.
     - Impact is not big but still an issue since an attacker can cause an increase in the cost.
+
+## APK Signing
+
+* **Generates X.509**
+
+```jsx
+keytool -genkey -v -keystore mykey.keystore -alias alias_name -keyalg RSA
+-keysize 2048 -validity 10000
+```
+
+* **For Signing**
+
+```jsx
+jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore
+mykey.keystore application.apk alias_name
+```
+
+There are lot of bugs that have been discovered related to signing process. But those bugs are in the way android OS verifies the application and not in the application it self.%
+
