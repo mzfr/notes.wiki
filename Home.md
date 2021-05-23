@@ -12,7 +12,7 @@ These are just some of my old notes I made about random stuff that I learned. Th
 
 * Making a boot2root VM
 	+ [Important rules](rules)
-	+ [General things](Make-boot2root-VM.md)
+	+ [General things](Make-boot2root-VM)
 	+ [Setting Systemd services](services)
 	+ [Setting fail2ban](fail2ban)
 
