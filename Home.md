@@ -21,6 +21,13 @@ These are just some of my old notes I made about random stuff that I learned. Th
 	+ [Broadcast Receivers](Broadcast_Receivers)
 	+ [Content Providers](Content_Providers)
 	+ [Services](Services)
+* BugBounty notes for **WEB**
+	+ [Authentication](Authentication)
+	+ [CORS](CORS)
+	+ [General Web](General)
+	+ [HTTP Parameter poisoning](HTTP-Parameter-poisoning)
+	+ [IDOR](IDOR)
+	+ [graphql](graphql)
 * [Starting with (n)vim](Learning-Vim)
 * [Bluetooth](bluetooth)(nothing big)
 * [Hacking boot2root/ OSCP notes](boot2root)
