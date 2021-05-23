@@ -27,7 +27,7 @@
 	- go to `.local/share/remmina/` and find the file
 	- Add all proxy setting there(https://gitlab.com/Remmina/Remmina/-/merge_requests/1927)   - Backups mostly contains .gz or .bak, if any file with non root perms is there or any file without those extension then check that out.
 
-# General Stuff
+# General
 
 * If you have downloaded the VM from Website like Vulnhub or any other website then make sure you run it in `host-only` mode. Even though Vulnhub can be super trusted but still it's good to be paranoid.
     - Most of the VM with `bridged` as their default network setting.
@@ -52,7 +52,7 @@
 * If for some reason dirsearch or gobuster doesn't work on any URL or if they show every URL as the right try to use wfuzz
     - `wfuzz -c -w wordlist --hw 12 --hc 400 URL`n
 
-## Wndows
+## Windows
 
 * Reverse shell for windows
     - https://www.hackingarticles.in/get-reverse-shell-via-windows-one-liner/
@@ -92,7 +92,7 @@ whoami /priv
 - If doing manual enum run
         - `reg query "HKLM\SOFTWARE\Microsoft\Windows NT\Currentversion\Winlogon"`i
 
-## For linux
+## Linux
 
 * Change host timezone
     - `echo "Asia/kolkata" > /etc/timezone`
